@@ -7,7 +7,7 @@ import { useApp } from '../../context/AppContext';
 
 export default function SettingsPage() {
   const navigate = useNavigate();
-  const { settings, setSettings, resetDemoData, setHasSeenOnboarding } = useApp();
+  const { settings, setSettings, resetDemoData } = useApp();
 
   const toggle = (key) => {
     setSettings((prev) => ({ ...prev, [key]: !prev[key] }));
@@ -78,12 +78,11 @@ export default function SettingsPage() {
           <button
             type="button"
             onClick={() => {
-              setHasSeenOnboarding(false);
               navigate('/splash');
             }}
             className="flex w-full items-center justify-center gap-2 rounded-full bg-[#101C2B] py-3 text-[12.5px] font-bold text-[#E8C97E]"
           >
-            <Play className="h-4 w-4" /> Replay Splash & Onboarding
+            <Play className="h-4 w-4" /> Replay Splash Screen
           </button>
 
           <button

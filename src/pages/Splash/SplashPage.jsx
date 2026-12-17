@@ -2,23 +2,21 @@ import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ShieldCheck } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
-import { useApp } from '../../context/AppContext';
 import { BRAND_INFO } from '../../data/catalog';
 
 export default function SplashPage() {
   const navigate = useNavigate();
-  const { hasSeenOnboarding } = useApp();
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      navigate(hasSeenOnboarding ? '/' : '/onboarding', { replace: true });
+      navigate('/', { replace: true });
     }, 2000);
     return () => clearTimeout(timer);
-  }, [hasSeenOnboarding, navigate]);
+  }, [navigate]);
 
   return (
     <div
-      onClick={() => navigate(hasSeenOnboarding ? '/' : '/onboarding', { replace: true })}
+      onClick={() => navigate('/', { replace: true })}
       className="relative flex h-full w-full cursor-pointer flex-col items-center justify-between overflow-hidden bg-[#101C2B] px-6 py-12 text-white select-none"
     >
       {/* Subtle rotating coin watermark in background */}

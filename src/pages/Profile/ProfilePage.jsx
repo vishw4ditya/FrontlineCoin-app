@@ -198,7 +198,7 @@ export default function ProfilePage() {
             type="button"
             onClick={() => {
               resetDemoData();
-              navigate('/onboarding');
+              navigate('/splash');
             }}
             className="mt-3 flex w-full items-center justify-center gap-2 rounded-full border border-red-200 bg-white py-2.5 text-[12.5px] font-bold text-red-600 shadow-xs transition hover:bg-red-50"
           >

@@ -11,7 +11,7 @@ import {
 import FlyingCoinOverlay from './components/cart/FlyingCoinOverlay';
 import DevicePreview from './components/layout/DevicePreview';
 import FloatingBottomNav from './components/navigation/FloatingBottomNav';
-import { AppProvider, useApp } from './context/AppContext';
+import { AppProvider } from './context/AppContext';
 
 import CartPage from './pages/Cart/CartPage';
 import CheckoutPage from './pages/Checkout/CheckoutPage';
@@ -20,7 +20,6 @@ import CustomBuilderPage from './pages/CustomBuilder/CustomBuilderPage';
 import CategoriesPage from './pages/Explore/CategoriesPage';
 import ExplorePage from './pages/Explore/ExplorePage';
 import HomePage from './pages/Home/HomePage';
-import OnboardingPage from './pages/Onboarding/OnboardingPage';
 import OrderDetailsPage from './pages/Orders/OrderDetailsPage';
 import OrdersPage from './pages/Orders/OrdersPage';
 import OrderTrackingPage from './pages/Orders/OrderTrackingPage';
@@ -36,7 +35,6 @@ import WishlistPage from './pages/Wishlist/WishlistPage';
 
 const HIDE_BOTTOM_NAV_PREFIXES = [
   '/splash',
-  '/onboarding',
   '/product/',
   '/viewer/',
   '/cart',
@@ -47,16 +45,15 @@ const HIDE_BOTTOM_NAV_PREFIXES = [
 function AppRoutes() {
   const location = useLocation();
   const navigate = useNavigate();
-  const { hasSeenOnboarding } = useApp();
 
-  // On very first visit at '/', play Splash -> Onboarding automatically
+  // On initial session load at '/', play Splash Screen -> Home
   useEffect(() => {
     const splashPlayed = sessionStorage.getItem('frontline_splash_done');
-    if (location.pathname === '/' && !hasSeenOnboarding && !splashPlayed) {
+    if (location.pathname === '/' && !splashPlayed) {
       sessionStorage.setItem('frontline_splash_done', '1');
       navigate('/splash', { replace: true });
     }
-  }, [location.pathname, hasSeenOnboarding, navigate]);
+  }, [location.pathname, navigate]);
 
   const showBottomNav = !HIDE_BOTTOM_NAV_PREFIXES.some((prefix) =>
     location.pathname.startsWith(prefix)
@@ -77,7 +74,7 @@ function AppRoutes() {
           >
             <Routes location={location}>
               <Route path="/splash" element={<SplashPage />} />
-              <Route path="/onboarding" element={<OnboardingPage />} />
+              <Route path="/onboarding" element={<Navigate to="/" replace />} />
               <Route path="/" element={<HomePage />} />
               <Route path="/categories" element={<CategoriesPage />} />
               <Route path="/explore" element={<ExplorePage />} />
