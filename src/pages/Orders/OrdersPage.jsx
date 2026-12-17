@@ -14,7 +14,7 @@ export default function OrdersPage() {
     <div className="flex h-full w-full flex-col overflow-hidden bg-[#101C2B]">
       <TopHeader showBack title="My Orders" subtitle={`${orders.length} order(s)`} />
 
-      <div className="no-scrollbar flex-1 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 pb-28">
+      <div className="no-scrollbar pb-nav-safe min-h-0 flex-1 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5">
         {orders.length === 0 ? (
           <EmptyState
             icon={Package}

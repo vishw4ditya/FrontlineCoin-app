@@ -158,7 +158,7 @@ export default function ExplorePage() {
       </div>
 
       {/* Warm White Product Grid Sheet */}
-      <div className="no-scrollbar flex-1 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-4 pb-28">
+      <div className="no-scrollbar pb-nav-safe min-h-0 flex-1 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-4">
         <div className="mb-3 flex items-center justify-between">
           <span className="text-[11.5px] font-semibold text-[#252B33]/65">
             Showing <strong className="text-[#101C2B]">{filteredProducts.length}</strong> coins

@@ -37,7 +37,7 @@ export default function HomePage() {
       <TopHeader />
 
       {/* Scrollable Body */}
-      <div className="no-scrollbar flex-1 overflow-y-auto">
+      <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto">
         {/* HERO SECTION — CENTERED COIN SHOWCASE + STICKY LAYER FOR SHEET OVERLAP */}
         <section className="sticky top-0 z-0 overflow-hidden bg-gradient-to-b from-[#09121D] via-[#0E1A2A] to-[#08101A] px-4 pt-3 pb-10 text-center text-white">
           {/* Concentric thin orbital gold rings + warm radial spotlight */}
@@ -126,7 +126,7 @@ export default function HomePage() {
         </section>
 
         {/* WARM WHITE COLLECTIONS SHEET (Slides upward over the navy hero on scroll) */}
-        <div className="relative z-20 -mt-3 rounded-t-[28px] bg-[#F4F2ED] px-4 pt-6 pb-28 text-[#101C2B] shadow-[0_-18px_45px_rgba(4,10,18,0.48)]">
+        <div className="pb-nav-safe relative z-20 -mt-3 rounded-t-[28px] bg-[#F4F2ED] px-4 pt-6 text-[#101C2B] shadow-[0_-18px_45px_rgba(4,10,18,0.48)]">
           {/* Shop by Category */}
           <div className="flex items-center justify-between">
             <div>

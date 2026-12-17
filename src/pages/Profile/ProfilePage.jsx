@@ -100,10 +100,10 @@ export default function ProfilePage() {
     <div className="relative flex h-full w-full flex-col overflow-hidden bg-[#101C2B]">
       <TopHeader title="Member Profile" />
 
-      <div className="no-scrollbar flex-1 overflow-y-auto pb-28">
+      <div className="no-scrollbar flex min-h-0 flex-1 flex-col overflow-y-auto">
         {/* Dark Profile Hero */}
-        <div className="px-4 pt-2 pb-6 text-white">
-          <div className="flex items-center justify-between rounded-[24px] border border-white/10 bg-[#172436] p-4 shadow-lg">
+        <div className="shrink-0 px-4 pt-2 pb-4 text-white">
+          <div className="flex items-center justify-between rounded-[22px] border border-white/10 bg-[#172436] p-3.5 shadow-lg">
             <div className="flex items-center gap-3.5">
               <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-2 border-[#C49A4A] bg-[#101C2B] font-display text-[18px] font-extrabold text-[#E8C97E]">
                 {profile.name
@@ -133,11 +133,11 @@ export default function ProfilePage() {
           </div>
 
           {/* Quick Stats */}
-          <div className="mt-3 grid grid-cols-3 gap-2">
+          <div className="mt-2.5 grid grid-cols-3 gap-2">
             <button
               type="button"
               onClick={() => navigate('/orders')}
-              className="rounded-[18px] border border-white/10 bg-[#172436] p-3 text-center"
+              className="rounded-[16px] border border-white/10 bg-[#172436] p-2.5 text-center"
             >
               <div className="font-display text-[18px] font-extrabold text-[#E8C97E]">
                 {orders.length}
@@ -147,7 +147,7 @@ export default function ProfilePage() {
             <button
               type="button"
               onClick={() => navigate('/wishlist')}
-              className="rounded-[18px] border border-white/10 bg-[#172436] p-3 text-center"
+              className="rounded-[16px] border border-white/10 bg-[#172436] p-2.5 text-center"
             >
               <div className="font-display text-[18px] font-extrabold text-white">
                 {wishlistIds.length}
@@ -157,7 +157,7 @@ export default function ProfilePage() {
             <button
               type="button"
               onClick={() => navigate('/custom')}
-              className="rounded-[18px] border border-white/10 bg-[#172436] p-3 text-center"
+              className="rounded-[16px] border border-white/10 bg-[#172436] p-2.5 text-center"
             >
               <div className="font-display text-[18px] font-extrabold text-[#6BD098]">$0</div>
               <div className="text-[10.5px] text-white/65">Mold Fee</div>
@@ -166,8 +166,8 @@ export default function ProfilePage() {
         </div>
 
         {/* Menu List Sheet */}
-        <div className="min-h-full rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 pb-10 text-[#101C2B]">
-          <div className="divide-y divide-[#E5E7EB] overflow-hidden rounded-[22px] bg-white shadow-xs ring-1 ring-[#101C2B]/6">
+        <div className="pb-nav-safe flex-1 rounded-t-[28px] bg-[#F4F2ED] px-4 pt-4 text-[#101C2B]">
+          <div className="divide-y divide-[#E5E7EB] overflow-hidden rounded-[20px] bg-white shadow-xs ring-1 ring-[#101C2B]/6">
             {menuRows.map((row) => {
               const Icon = row.icon;
               return (
@@ -175,17 +175,17 @@ export default function ProfilePage() {
                   key={row.label}
                   type="button"
                   onClick={row.onClick}
-                  className="flex w-full items-center justify-between px-4 py-3.5 text-left transition hover:bg-[#FAF7F0]"
+                  className="flex w-full items-center justify-between px-4 py-2.5 text-left transition hover:bg-[#FAF7F0]"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#101C2B]/6 text-[#101C2B]">
+                    <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#101C2B]/6 text-[#101C2B]">
                       <Icon className="h-4 w-4 text-[#9B7732]" />
                     </div>
                     <div>
-                      <div className="font-display text-[13px] font-bold text-[#101C2B]">
+                      <div className="font-display text-[12.5px] font-bold text-[#101C2B]">
                         {row.label}
                       </div>
-                      <div className="text-[11px] text-[#252B33]/55">{row.meta}</div>
+                      <div className="text-[10.5px] text-[#252B33]/55">{row.meta}</div>
                     </div>
                   </div>
                   <ChevronRight className="h-4 w-4 text-[#252B33]/40" />
@@ -200,7 +200,7 @@ export default function ProfilePage() {
               resetDemoData();
               navigate('/onboarding');
             }}
-            className="mt-4 flex w-full items-center justify-center gap-2 rounded-full border border-red-200 bg-white py-3 text-[12.5px] font-bold text-red-600 shadow-xs transition hover:bg-red-50"
+            className="mt-3 flex w-full items-center justify-center gap-2 rounded-full border border-red-200 bg-white py-2.5 text-[12.5px] font-bold text-red-600 shadow-xs transition hover:bg-red-50"
           >
             <LogOut className="h-4 w-4" /> Log Out & Reset Demo Session
           </button>

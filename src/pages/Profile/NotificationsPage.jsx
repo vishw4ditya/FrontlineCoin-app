@@ -60,7 +60,7 @@ export default function NotificationsPage() {
         </div>
       </div>
 
-      <div className="no-scrollbar flex-1 space-y-2.5 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 pb-28">
+      <div className="no-scrollbar pb-nav-safe min-h-0 flex-1 space-y-2.5 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5">
         {filtered.length === 0 ? (
           <div className="py-12 text-center text-[13px] text-[#252B33]/60">
             <Bell className="mx-auto mb-2 h-6 w-6 text-[#C49A4A]" />

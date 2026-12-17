@@ -68,7 +68,7 @@ export default function DevicePreview({ children, statusDark = true }) {
       <div
         ref={appShellRef}
         style={{ height: 'var(--app-h, 100dvh)' }}
-        className="@container relative flex w-full max-w-full flex-col overflow-hidden bg-[#101C2B] text-[#101C2B] select-text"
+        className="@container relative flex w-full max-w-full min-h-0 flex-col overflow-hidden bg-[#101C2B] text-[#101C2B] select-text"
       >
         <Toaster
           position="top-center"
@@ -139,7 +139,7 @@ export default function DevicePreview({ children, statusDark = true }) {
               },
             }}
           />
-          <div className="relative flex flex-1 flex-col overflow-hidden">
+          <div className="relative flex min-h-0 flex-1 flex-col overflow-hidden">
             {children}
           </div>
 

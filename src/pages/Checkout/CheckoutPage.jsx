@@ -81,7 +81,7 @@ export default function CheckoutPage() {
 
       <form
         onSubmit={handlePlaceOrder}
-        className="no-scrollbar flex-1 space-y-4 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 pb-32 text-[#101C2B]"
+        className="no-scrollbar pb-nav-safe min-h-0 flex-1 space-y-4 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 text-[#101C2B]"
       >
         {/* Clear Demo Payment Disclosure */}
         <div className="flex items-start gap-2.5 rounded-[18px] border border-[#C49A4A]/45 bg-[#101C2B] p-3.5 text-white">

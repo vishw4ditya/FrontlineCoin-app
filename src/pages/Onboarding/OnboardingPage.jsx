@@ -49,7 +49,7 @@ export default function OnboardingPage() {
   };
 
   return (
-    <div className="relative flex h-full w-full flex-col justify-between overflow-hidden bg-gradient-to-b from-[#0E1A2A] via-[#101C2B] to-[#0A121D] text-white">
+    <div className="no-scrollbar relative flex h-full w-full flex-col justify-between overflow-y-auto bg-gradient-to-b from-[#0E1A2A] via-[#101C2B] to-[#0A121D] text-white">
       {/* Top-right architectural blueprint grid inspired by reference */}
       <div
         className="bg-blueprint-grid pointer-events-none absolute top-0 right-0 h-60 w-60 opacity-75 [mask-image:radial-gradient(ellipse_at_top_right,black,transparent_72%)]"

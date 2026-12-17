@@ -214,7 +214,7 @@ export default function CustomBuilderPage() {
       </div>
 
       {/* Builder Controls Warm White Sheet */}
-      <div className="no-scrollbar flex-1 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-4 pb-28 text-[#101C2B]">
+      <div className="no-scrollbar pb-nav-safe min-h-0 flex-1 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-4 text-[#101C2B]">
         {/* 3 Step Tabs */}
         <div className="grid grid-cols-3 gap-1.5 rounded-full bg-white p-1 shadow-xs ring-1 ring-[#101C2B]/6">
           {[

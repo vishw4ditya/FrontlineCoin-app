@@ -18,7 +18,7 @@ export default function WishlistPage() {
         subtitle={`${wishlistProducts.length} saved coin(s)`}
       />
 
-      <div className="no-scrollbar flex-1 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 pb-28">
+      <div className="no-scrollbar pb-nav-safe min-h-0 flex-1 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5">
         {wishlistProducts.length === 0 ? (
           <EmptyState
             icon={Heart}

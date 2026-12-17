@@ -48,7 +48,7 @@ export default function CartPage() {
     <div className="flex h-full w-full flex-col overflow-hidden bg-[#101C2B]">
       <TopHeader showBack title="Shopping Cart" subtitle={`${cart.length} line item(s)`} />
 
-      <div className="no-scrollbar flex-1 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 pb-32">
+      <div className="no-scrollbar pb-nav-safe min-h-0 flex-1 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5">
         {cart.length === 0 ? (
           <EmptyState
             icon={ShoppingBag}

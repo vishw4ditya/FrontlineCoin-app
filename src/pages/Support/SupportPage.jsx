@@ -27,7 +27,7 @@ export default function SupportPage() {
     <div className="flex h-full w-full flex-col overflow-hidden bg-[#101C2B]">
       <TopHeader showBack title="Customer Support" subtitle={BRAND_INFO.availability} />
 
-      <div className="no-scrollbar flex-1 space-y-4 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 pb-28 text-[#101C2B]">
+      <div className="no-scrollbar pb-nav-safe min-h-0 flex-1 space-y-4 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 text-[#101C2B]">
         {/* Direct Contact Cards */}
         <div className="grid grid-cols-2 gap-2.5">
           <a

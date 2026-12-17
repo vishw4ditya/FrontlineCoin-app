@@ -181,7 +181,7 @@ function ProductDetailsInner({ product }) {
   return (
     <div className="relative flex h-full w-full flex-col overflow-hidden bg-[#EBE8E1] text-white">
       {/* Scrollable Page Wrapper: Sticky 3D Preview (z-10) + Overlapping Navy Sheet (z-20) */}
-      <div className="no-scrollbar flex-1 overflow-y-auto">
+      <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto">
         {/* LAYER 2: STICKY 3D COIN PREVIEW STAGE (Remains behind Navy Info Panel on scroll) */}
         <section className="sticky top-0 z-10 bg-[#EBE8E1] px-4 pt-2 pb-6 text-[#101C2B]">
           {/* Top Floating Navigation Bar: Back | Finish Dots | Wishlist */}
@@ -338,7 +338,7 @@ function ProductDetailsInner({ product }) {
         </section>
 
         {/* LAYER 3: OVERLAPPING DARK NAVY PRODUCT PANEL (Slides upward over coin on scroll) */}
-        <section className="relative z-20 -mt-3 min-h-[540px] rounded-t-[30px] border-t border-white/10 bg-[#101C2B] px-5 pt-5 pb-28 text-white shadow-[0_-18px_42px_rgba(6,12,20,0.48)]">
+        <section className="pb-nav-safe relative z-20 -mt-3 rounded-t-[30px] border-t border-white/10 bg-[#101C2B] px-5 pt-5 text-white shadow-[0_-18px_42px_rgba(6,12,20,0.48)]">
           {/* Subtle drag indicator bar */}
           <div className="mx-auto mb-4 h-1 w-10 rounded-full bg-white/15" aria-hidden="true" />
 

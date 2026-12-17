@@ -65,7 +65,7 @@ function AppRoutes() {
 
   return (
     <DevicePreview statusDark={!isLightStatus}>
-      <div className="relative flex h-full w-full flex-col overflow-hidden">
+      <div className="relative flex h-full min-h-0 w-full flex-col overflow-hidden">
         <AnimatePresence mode="wait">
           <motion.div
             key={location.pathname}
@@ -73,7 +73,7 @@ function AppRoutes() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0.75 }}
             transition={{ duration: 0.18, ease: 'easeOut' }}
-            className="h-full w-full flex-1 overflow-hidden"
+            className="h-full min-h-0 w-full flex-1 overflow-hidden"
           >
             <Routes location={location}>
               <Route path="/splash" element={<SplashPage />} />

@@ -13,7 +13,7 @@ export default function PaymentSuccessPage() {
   const order = orders.find((o) => o.id === orderId) || orders[0];
 
   return (
-    <div className="flex h-full w-full flex-col items-center justify-between bg-[#101C2B] px-6 pt-12 pb-8 text-center text-white">
+    <div className="no-scrollbar flex h-full w-full flex-col items-center justify-between overflow-y-auto bg-[#101C2B] px-6 pt-12 pb-10 text-center text-white">
       <div className="mt-4 flex flex-col items-center">
         <motion.div
           initial={{ scale: 0.5, opacity: 0 }}

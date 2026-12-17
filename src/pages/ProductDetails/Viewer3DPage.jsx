@@ -75,7 +75,7 @@ function Viewer3DInner({ product }) {
       </header>
 
       {/* Full 3D Viewport */}
-      <div className="relative flex-1">
+      <div className="relative min-h-0 flex-1">
         <div className="pointer-events-none absolute top-1/2 left-1/2 h-60 w-60 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#C49A4A]/15 blur-[90px]" />
         <RealisticProductCoin3D
           key={product.id}

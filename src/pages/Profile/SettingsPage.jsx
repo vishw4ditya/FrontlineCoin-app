@@ -17,7 +17,7 @@ export default function SettingsPage() {
     <div className="flex h-full w-full flex-col overflow-hidden bg-[#101C2B]">
       <TopHeader showBack title="App & 3D Settings" />
 
-      <div className="no-scrollbar flex-1 space-y-4 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 pb-28 text-[#101C2B]">
+      <div className="no-scrollbar pb-nav-safe min-h-0 flex-1 space-y-4 overflow-y-auto rounded-t-[28px] bg-[#F4F2ED] px-4 pt-5 text-[#101C2B]">
         {/* 3D Quality */}
         <div className="rounded-[22px] bg-white p-4 shadow-xs ring-1 ring-[#101C2B]/6">
           <div className="flex items-center gap-2 font-display text-[14px] font-bold">
