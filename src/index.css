@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #101C2B;
+  --color-navy-deep: #0B1420;
+  --color-navy-light: #19283A;
+  --color-gold: #C49A4A;
+  --color-gold-light: #D9B76F;
+  --color-gold-dark: #9B7732;
+  --color-warm-white: #F4F2ED;
+  --color-charcoal: #252B33;
+  --color-light-grey: #E5E7EB;
+
+  --font-display: "Montserrat", system-ui, sans-serif;
+  --font-condensed: "Oswald", "Montserrat", sans-serif;
+  --font-serif: "Libre Baskerville", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --app-h: 100dvh;
+  --frame-scale: 0.88;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Native app feel inside scroll viewports */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle architectural blueprint grid for dark hero surfaces (inspired by reference) */
+.bg-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Metallic gold text & shimmer */
+.text-gold-metallic {
+  background: linear-gradient(135deg, #F3DFB1 0%, #C49A4A 45%, #8D6A29 75%, #E7C983 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-gold-metallic {
+  background: linear-gradient(135deg, #DFBF7B 0%, #C49A4A 50%, #A98034 100%);
+}
+
+@keyframes coinFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-coin-float {
+  animation: coinFloat 4.5s ease-in-out infinite;
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmerSweep 2.6s ease-in-out infinite;
+}
